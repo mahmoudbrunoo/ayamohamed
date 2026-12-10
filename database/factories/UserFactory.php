@@ -37,7 +37,7 @@ class UserFactory extends Factory
             'mother_phone' => '012' . fake()->numerify('########'),
             'national_id' => '3' . fake()->unique()->numerify('#############'),
             'governorate' => fake()->randomElement(User::GOVERNORATES),
-            'school' => 'مدرسة ' . fake()->randomElement(['النصر', 'المستقبل', 'الأورمان', 'طه حسين']) . ' الثانوية',
+            'school' => 'مدرسة ' . fake()->randomElement(['النصر', 'المستقبل', 'الأورمان', 'طه حسين']) . ' الإعدادية',
             'academic_year' => fake()->numberBetween(1, 3),
             'gender' => fake()->randomElement(['male', 'female']),
             'status' => User::STATUS_APPROVED,

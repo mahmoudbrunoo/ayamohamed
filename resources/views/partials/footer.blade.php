@@ -13,7 +13,7 @@
             </div>
 
             <p class="mt-4 text-sm font-semibold leading-7 text-slate-500 dark:text-slate-400">
-                {{ setting('footer.bio', 'منصة تعليمية متخصصة لطلاب الثانوية العامة — شرح مبسط، امتحانات دورية، ومتابعة مستمرة لكل طالب.') }}
+                {{ setting('footer.bio', 'منصة تعليمية متخصصة لطلاب المرحلة الإعدادية — شرح مبسط، امتحانات دورية، ومتابعة مستمرة لكل طالب.') }}
             </p>
 
             <p class="mt-5 text-sm font-black text-slate-800 dark:text-slate-200">

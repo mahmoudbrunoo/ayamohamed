@@ -59,7 +59,7 @@
                 <label for="academic_year" class="label">الصف الدراسي (اختياري)</label>
                 <select id="academic_year" name="academic_year" class="input">
                     <option value="">كل الصفوف</option>
-                    @foreach ([1 => 'الصف الأول الثانوي', 2 => 'الصف الثاني الثانوي', 3 => 'الصف الثالث الثانوي'] as $year => $label)
+                    @foreach ([1 => 'الصف الأول الإعدادي', 2 => 'الصف الثاني الإعدادي', 3 => 'الصف الثالث الإعدادي'] as $year => $label)
                         <option value="{{ $year }}" @selected((int) old('academic_year', $book->academic_year) === $year)>{{ $label }}</option>
                     @endforeach
                 </select>

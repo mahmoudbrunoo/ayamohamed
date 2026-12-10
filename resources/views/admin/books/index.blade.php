@@ -54,7 +54,7 @@
                             </td>
                             <td class="font-semibold">{{ $book->stock ?? 'غير محدود' }}</td>
                             <td class="text-xs font-semibold text-slate-500">
-                                {{ $book->academic_year ? 'الصف ' . ['1' => 'الأول', '2' => 'الثاني', '3' => 'الثالث'][(string) $book->academic_year] . ' الثانوي' : 'كل الصفوف' }}
+                                {{ $book->academic_year ? 'الصف ' . ['1' => 'الأول', '2' => 'الثاني', '3' => 'الثالث'][(string) $book->academic_year] . ' الإعدادي' : 'كل الصفوف' }}
                             </td>
                             <td>
                                 @if ($book->is_published)
